@@ -1,0 +1,51 @@
+## Happy path
+
+1. Submission received by tool vendor as a PR
+2. Reviewer assign to self
+3. Reviewer assign milestones "[In review](https://github.com/w3c/wai-evaluation-tools-list/milestone/1)" milestone
+4. Reviewer completes review
+5. Reviewer assigns to "[iadawn](https://github.com/iadawn) Kevin White" (Team reviewer)
+6. Reviewer assigns milestone "[Team review](https://github.com/w3c/wai-evaluation-tools-list/milestone/6)"
+7. Team reviewer completes review
+8. Team reviewer assigns to "[shawna-slh](https://github.com/shawna-slh) Shawn Lawton Henry" (Website manager)
+9. Team reviewer assigns to milestone "[Ready to publish](https://github.com/w3c/wai-evaluation-tools-list/milestone/7)"
+10. Team reviewer sends successful email to vendor contact
+10. Website manager merges PR and publishes
+11. Website manager assigns milestone "[Published](https://github.com/w3c/wai-evaluation-tools-list/milestone/8)"
+
+## Additional input from vendor
+
+1. Reviewer assigns clears assignees
+2. Reviewer sends email with requested information to vendor contact
+3. Reviewer assigns to milestone "[Waiting for vendor response](https://github.com/w3c/wai-evaluation-tools-list/milestone/5)"
+4. Vendor responds
+5. Reviewer assigns to self
+6. Reviewer assigns to milestone "[In review](https://github.com/w3c/wai-evaluation-tools-list/milestone/1)" or "[Team review](https://github.com/w3c/wai-evaluation-tools-list/milestone/6)" as appropriate
+7. Progress as for Happy path
+
+## Additional input required from Team
+
+1. Reviewer assigns to "[iadawn](https://github.com/iadawn) Kevin White" (Team reviewer)
+2. Reviewer assigns to "[Needs more attention](https://github.com/w3c/wai-evaluation-tools-list/milestone/3)" milestone
+3. Team reviewer responds
+4. Team reviewer assigns to Reviewer
+5. Team reviewer assigns milestone "[In review](https://github.com/w3c/wai-evaluation-tools-list/milestone/1)"
+6. Progress as for Happy path
+
+## Not in scope
+
+1. Reviewer determines that submission is not in scope
+2. Reviewer clears assignees
+3. Reviewer assigns milestone "[Out of scope](https://github.com/w3c/wai-evaluation-tools-list/milestone/2)"
+4. Reviewer responds to vendor contact
+
+## Vendor withdraws submission
+
+1. Reviewer or Website manager clears assignees
+2. Reviewer or Website manager assigns milestone "[Withdrawn](https://github.com/w3c/wai-evaluation-tools-list/milestone/4)"
+
+## Email templates
+
+* [TODO] Successful submission
+* [TODO] Rejected submission - out of scope
+* [TODO] Request for additional information
