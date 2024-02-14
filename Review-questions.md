@@ -14,7 +14,7 @@ Tools that will not be included in this list are:
 * Checklists of accessibility requirements or Success Criteria.
 * Recommendations, best practices, or methodologies about digital accessibility.
 
-## Additional check points
+## Additional questions
 
 * Does the tool form part of a related set of tools? For example, testing packages in the same coding language but designed for different testing frameworks. Ideally these should be grouped together.
 * Is there evidence to support the claimed features?
