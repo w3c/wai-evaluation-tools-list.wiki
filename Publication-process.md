@@ -24,6 +24,15 @@
 6. Reviewer assigns to milestone "[In review](https://github.com/w3c/wai-evaluation-tools-list/milestone/1)" or "[Team review](https://github.com/w3c/wai-evaluation-tools-list/milestone/6)" as appropriate
 7. Progress as for Happy path
 
+### Additional input from vendor after initial publication
+
+If a change or a clarification to the features of the tool is received after the tool has been published, then follow this process.
+
+1. Reviewer creates a new branch against the master branch
+2. Reviewer makes and commits appropriate changes to the tool record
+3. Reviewer creates a PR for the changes
+4. Progress as from stage 6 in the [Happy Path](https://github.com/w3c/wai-evaluation-tools-list/wiki/Publication-process#happy-path)
+
 ## Additional input required from Team
 
 1. Reviewer assigns to "[iadawn](https://github.com/iadawn) Kevin White" (Team reviewer)
