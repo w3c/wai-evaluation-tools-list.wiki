@@ -3,15 +3,16 @@
 1. Submission received by tool vendor as a PR
 2. Reviewer assign to self
 3. Reviewer assign milestones "[In review](https://github.com/w3c/wai-evaluation-tools-list/milestone/1)" milestone
-4. Reviewer completes review
-5. Reviewer assigns to "[iadawn](https://github.com/iadawn) Kevin White" (Team reviewer)
-6. Reviewer assigns milestone "[Team review](https://github.com/w3c/wai-evaluation-tools-list/milestone/6)"
-7. Team reviewer completes review
-8. Team reviewer assigns to "[shawna-slh](https://github.com/shawna-slh) Shawn Lawton Henry" (Website manager)
-9. Team reviewer assigns to milestone "[Ready to publish](https://github.com/w3c/wai-evaluation-tools-list/milestone/7)"
-10. Team reviewer sends successful email to vendor contact
-10. Website manager merges PR and publishes
-11. Website manager assigns milestone "[Published](https://github.com/w3c/wai-evaluation-tools-list/milestone/8)"
+4. Reviewer ensures there is no prior rejected submission for the same tool - search [Out of Scope](https://github.com/w3c/wai-evaluation-tools-list/milestone/2) PRs
+5. Reviewer completes review
+6. Reviewer assigns to "[iadawn](https://github.com/iadawn) Kevin White" (Team reviewer)
+7. Reviewer assigns milestone "[Team review](https://github.com/w3c/wai-evaluation-tools-list/milestone/6)"
+8. Team reviewer completes review
+9. Team reviewer assigns to "[shawna-slh](https://github.com/shawna-slh) Shawn Lawton Henry" (Website manager)
+10. Team reviewer assigns to milestone "[Ready to publish](https://github.com/w3c/wai-evaluation-tools-list/milestone/7)"
+11. Team reviewer sends successful email to vendor contact
+12. Website manager merges PR and publishes
+13. Website manager assigns milestone "[Published](https://github.com/w3c/wai-evaluation-tools-list/milestone/8)"
 
 ## Additional input from vendor
 
