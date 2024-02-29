@@ -18,4 +18,5 @@ Tools that will not be included in this list are:
 
 * Does the tool form part of a related set of tools? For example, testing packages in the same coding language but designed for different testing frameworks. Ideally these should be grouped together.
 * Is there evidence to support the claimed features?
-* ...
+* Does the main link goes to specific information about the tool, and not to a higher-level page such as the company home page?
+* Is the link to the accessibility statement for the tool listed?
