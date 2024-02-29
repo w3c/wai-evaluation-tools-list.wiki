@@ -16,6 +16,7 @@ Tools that will not be included in this list are:
 
 ## Additional questions
 
+* Does the vendor make claims such as "this tool helps you easily find and fix 100% of WCAG issues"? It is not possible to automatically find and/or fix all WCAG issues. In this case, highlight the challenge of 100% automatic coverage to the vendor and ask for clarification of the claim.
 * Does the tool form part of a related set of tools? For example, testing packages in the same coding language but designed for different testing frameworks. Ideally these should be grouped together.
 * Is there evidence to support the claimed features?
 * Does the main link goes to specific information about the tool, and not to a higher-level page such as the company home page?
