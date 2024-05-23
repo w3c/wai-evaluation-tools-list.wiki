@@ -42,6 +42,15 @@ If a change or a clarification to the features of the tool is received after the
 5. Team reviewer assigns milestone "[In review](https://github.com/w3c/wai-evaluation-tools-list/milestone/1)"
 6. Progress as for Happy path
 
+## Spam submission
+
+1. Reviewer determines that submission is spam
+2. Reviewer assigns to "[iadawn](https://github.com/iadawn) Kevin White" (Team reviewer)
+3. Reviewer comments that submission is spam
+4. Reviewer assigns milestone "[Out of scope](https://github.com/w3c/wai-evaluation-tools-list/milestone/2)"
+5. Team reviewer closes PR and deletes branch. Note that there is no way to delete the PR itself.
+
+
 ## Not in scope
 
 1. Reviewer determines that submission is not in scope
